@@ -1,0 +1,19 @@
+"NOM_REG","famille_1","part_basse","part_haute","projets","famille_2","haute_2","distincte"
+"Auvergne-Rhône-Alpes","Ouvriers de la construction et du bâtiment",0.714767195106728,0.747222568967669,16022,"Fonctions sociales et médico-sociales",0.650771521814898,TRUE
+"Bourgogne-Franche-Comté","Ouvriers de la construction et du bâtiment",0.673608159796005,0.712707182320442,4706,"Fonctions sociales et médico-sociales",0.576709133321371,TRUE
+"Bretagne","Ouvriers de la construction et du bâtiment",0.722596448254746,0.750765462339253,6532,"Ouvriers des secteurs de l'industrie",0.578787878787879,TRUE
+"Centre-Val de Loire","Ouvriers de la construction et du bâtiment",0.607506217499435,0.656341849423468,4423,"Autres métiers",0.434248788368336,TRUE
+"Corse","Ouvriers de la construction et du bâtiment",0.678893178893179,0.696911196911197,1554,"Ouvriers des secteurs de l'industrie",0.696261682242991,FALSE
+"Grand Est","Ouvriers de la construction et du bâtiment",0.665303738317757,0.695677570093458,10272,"Fonctions sociales et médico-sociales",0.567984210807063,TRUE
+"Guadeloupe","Ouvriers de la construction et du bâtiment",0.635441527446301,0.659307875894988,1676,"Fonctions sociales et médico-sociales",0.439553990610329,TRUE
+"Guyane","Fonctions sociales et médico-sociales",0.571014492753623,0.602898550724638,1380,"Ouvriers de la construction et du bâtiment",0.535,TRUE
+"Hauts-de-France","Ouvriers de la construction et du bâtiment",0.647820246672365,0.67663939430944,8189,"Fonctions sociales et médico-sociales",0.504125412541254,TRUE
+"La Réunion","Ouvriers de la construction et du bâtiment",0.543230016313214,0.552365415986949,3065,"Fonctions liées à la vente, au tourisme et aux services",0.345264356365189,TRUE
+"Martinique","Ouvriers des secteurs de l'industrie",0.65948275862069,0.711206896551724,696,"Ouvriers de la construction et du bâtiment",0.615384615384615,TRUE
+"Mayotte","Ouvriers de la construction et du bâtiment",0.635880398671096,0.657142857142857,1505,"Fonctions sociales et médico-sociales",0.664188351920694,FALSE
+"Normandie","Ouvriers de la construction et du bâtiment",0.682651391162029,0.719312602291326,6110,"Autres techniciens et employés",0.694768918232605,FALSE
+"Nouvelle-Aquitaine","Ouvriers de la construction et du bâtiment",0.692152409790563,0.724787618807301,11889,"Autres techniciens et employés",0.685816382627818,TRUE
+"Occitanie","Autres techniciens et employés",0.600495594713656,0.663270925110132,3632,"Ouvriers de la construction et du bâtiment",0.618467109233555,FALSE
+"Pays de la Loire","Ouvriers de la construction et du bâtiment",0.747940267765191,0.766992790937178,7768,"Autres techniciens et employés",0.688730385164051,TRUE
+"Provence-Alpes-Côte d'Azur","Autres techniciens et employés",0.583505154639175,0.614138438880707,3395,"Fonctions sociales et médico-sociales",0.45898361083337,TRUE
+"Île-de-France","Ouvriers de la construction et du bâtiment",0.538611259792711,0.556128655539876,20551,"Autres techniciens et employés",0.531493815413892,TRUE
